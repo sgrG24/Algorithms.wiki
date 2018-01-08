@@ -17,3 +17,5 @@ I am new to github,therefore i watch tutorials on YouTube and learn how to use g
 
 # **Last note**
 At the end, i learned a lot from KWoC and I want to say thank you to KOSS for organizing such a great event. I learn about open source contribution and other skills such as time management,team work. KWoC made my december productive. And after KWoC, looking forward for GSoC.
+
+`Prateek: Thanks for the contribution. Had a great time working with you`
